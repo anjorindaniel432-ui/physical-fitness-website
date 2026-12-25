@@ -1,0 +1,466 @@
+*{
+    text-decoration: none;
+}
+* {
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.navdiv {
+  background-color: black;
+  padding: 15px 30px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo a {
+  font-size: 35px;
+  font-weight: 700;
+  color: white;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar li {
+  list-style: none;
+}
+
+.navbar li a {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.navbar li a:hover {
+  color: #e0e0e0;
+}
+
+.navbar button {
+  background-color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+.navbar button a {
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.navbar button:hover {
+  background-color: #333;
+}
+
+
+/* Remove default spacing */
+body {
+    margin: 0;
+}
+
+/* Hero section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+}
+
+/* Background image */
+.hero-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Text on the image */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+}
+
+/* ABOUT US SECTION */
+
+.about-us {
+    padding: 100px 8%;
+    background: #f5f5f5;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+.about-text {
+    max-width: 700px;
+}
+
+.about-text h4 {
+    color: gray;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about-text h2 {
+    font-size: 40px;
+    color: #222;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.about-text button {
+    background: black;
+    color: #e0e0e0;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.what-we-do {
+    padding: 80px 8%;
+    background: #ffffff;
+}
+
+.fitness-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1450px;
+    margin: auto;
+}
+
+.fitness-card {
+    padding: 60px 45px;
+    min-height: 350px;
+    border: 1px solid #e8e8e8;
+    border-radius: 18px;
+    background: #ffffff;
+    transition: all 0.4s ease;
+}
+
+.fitness-icon {
+    width: 75px;
+    height: 75px;
+    background: #fff1e8;
+    color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    font-size: 30px;
+    margin-bottom: 38px;
+}
+
+.fitness-card h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+    color: #101828;
+}
+
+.fitness-card p {
+    color: #858585;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 40px;
+}
+
+.fitness-card a {
+    color: grey;
+    font-weight: 700;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+/* Middle blue card */
+
+.fitness-card.active {
+    background: black;
+    color: white;
+}
+
+.fitness-card.active h2,
+.fitness-card.active p,
+.fitness-card.active a {
+    color: white;
+}
+
+/* Hover animation */
+
+.fitness-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    border-color: grey;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 900px) {
+    .fitness-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.signup-section {
+    background: grey;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.signup-section h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.signup-section p {
+    color: #cccccc;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.signup-btn {
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 16px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background: #ffffff;
+    color: black;
+}
+
+.contact-section {
+    background: #ffffff;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.contact-heading h2 {
+    font-size: 30px;
+    color: #111;
+    margin: 10px 0;
+}
+
+.contact-heading p {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.social-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.social-card {
+    padding: 25px 15px;
+    background: #f7f7f7;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #111;
+    transition: 0.3s ease;
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    background: #111;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin: 0 auto 15px;
+}
+
+.social-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.social-card p {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.social-card span {
+    font-size: 12px;
+    font-weight: bold;
+    color: #111;
+}
+
+.social-card:hover {
+    background: #111;
+    transform: translateY(-5px);
+}
+
+.social-card:hover h3,
+.social-card:hover span {
+    color: white;
+}
+
+.social-card:hover p {
+    color: #aaa;
+}
+
+.social-card:hover .social-icon {
+    background: white;
+    color: #111;
+}
+
+@media (max-width: 650px) {
+    .social-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.footer {
+    background: #111111;
+    color: white;
+    padding: 45px 8% 20px;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.footer-content h2 span {
+    color: #888888;
+}
+
+.footer-content p {
+    color: #999999;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.footer-links a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333333;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    color: #777777;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.opening-bar {
+    background: #d6d6d6;
+    color: #111111;
+    overflow: hidden;
+    padding: 27px 0;
+    white-space: nowrap;
+}
+
+.opening-track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    gap: 45px;
+    animation: moveText 20s linear infinite;
+}
+
+.opening-track span {
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.opening-track span:nth-child(even) {
+    color: #777777;
+    font-size: 20px;
+}
+
+@keyframes moveText {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
